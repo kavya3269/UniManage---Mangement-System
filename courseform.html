@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Form — UniManage</title>
+  <link rel="stylesheet" href="style/design-system.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title" id="crs-form-title">Add New Course</h1>
+            <p class="page-desc">Configure program code, level, duration, and department.</p>
+          </div>
+          <div class="page-actions">
+            <a href="course.html" class="btn btn-secondary">Back to Courses</a>
+          </div>
+        </div>
+
+        <form id="course-form" class="card" novalidate>
+          <div class="card-header">
+            <h2 class="card-title">Course Details</h2>
+          </div>
+          <div class="card-body">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="crs-code">Course Code <span class="req">*</span></label>
+                <input type="text" id="crs-code" class="input" placeholder="e.g., CS-101" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="crs-name">Course Name <span class="req">*</span></label>
+                <input type="text" id="crs-name" class="input" placeholder="e.g., B.Tech Computer Science" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="crs-type">Program Level <span class="req">*</span></label>
+                <select id="crs-type" class="select" required>
+                  <option value="">-- Select Level --</option>
+                  <option value="Under-Graduate">Under-Graduate</option>
+                  <option value="Post-Graduate">Post-Graduate</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="crs-duration">Duration</label>
+                <input type="text" id="crs-duration" class="input" value="4 Years" placeholder="e.g., 4 Years">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="crs-credits">Total Credits</label>
+                <input type="number" id="crs-credits" class="input" value="160" min="1">
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <a href="course.html" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary" id="crs-save-btn">Save Course</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/course.js"></script>
+</body>
+</html>

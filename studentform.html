@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Form — UniManage — Student Management</title>
+  <link rel="stylesheet" href="style/design-system.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title" id="form-page-title">Add New Student</h1>
+            <p class="page-desc" id="form-page-desc">Enroll a student with complete personal and academic details.</p>
+          </div>
+          <div class="page-actions">
+            <a href="student.html" class="btn btn-secondary">Back to Students</a>
+          </div>
+        </div>
+
+        <form id="student-form" class="card" novalidate>
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Student Information</h2>
+              <p class="card-subtitle">Fields marked with <span style="color:var(--danger);">*</span> are required.</p>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <div style="display:flex;align-items:center;gap:18px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--border-color);flex-wrap:wrap;">
+              <div id="avatar-preview-box">
+                <span class="avatar avatar-lg">ST</span>
+              </div>
+              <div>
+                <label class="form-label" for="stu-avatar" style="display:block;margin-bottom:6px;">Profile Picture</label>
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                  <input type="file" id="stu-avatar" accept="image/*" class="input" style="padding-top:6px;height:auto;">
+                  <button type="button" class="btn btn-ghost btn-sm" id="remove-avatar-btn">Remove</button>
+                </div>
+                <div class="form-hint">Optional. PNG or JPG up to 500 KB.</div>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="stu-enroll">Enrollment Number <span class="req">*</span></label>
+                <input type="text" id="stu-enroll" class="input" placeholder="e.g., UNI2026009" required>
+                <span class="form-error" id="err-enroll"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="stu-name" class="input" placeholder="e.g., Aarav Sharma" required>
+                <span class="form-error" id="err-name"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="stu-email" class="input" placeholder="student@university.edu" required>
+                <span class="form-error" id="err-email"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-phone">Phone Number</label>
+                <input type="tel" id="stu-phone" class="input" placeholder="+91 9876543210">
+                <span class="form-error" id="err-phone"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-dob">Date of Birth</label>
+                <input type="date" id="stu-dob" class="input">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-gender">Gender <span class="req">*</span></label>
+                <select id="stu-gender" class="select" required>
+                  <option value="">-- Select Gender --</option>
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                </select>
+                <span class="form-error" id="err-gender"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-course">Course <span class="req">*</span></label>
+                <select id="stu-course" class="select" required>
+                  <option value="">-- Select Course --</option>
+                </select>
+                <span class="form-error" id="err-course"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-admission">Admission Date <span class="req">*</span></label>
+                <input type="date" id="stu-admission" class="input" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="stu-status">Student Status <span class="req">*</span></label>
+                <select id="stu-status" class="select">
+                  <option value="Active">Active</option>
+                  <option value="Inactive">Inactive</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label class="form-label" for="stu-address">Address</label>
+                <textarea id="stu-address" class="textarea" placeholder="Street, City, State, Postal Code"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <a href="student.html" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary" id="save-stu-btn">Save Student</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/studentform.js"></script>
+</body>
+</html>

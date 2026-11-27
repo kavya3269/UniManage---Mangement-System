@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teachers — UniManage</title>
+  <link rel="stylesheet" href="style/design-system.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Faculty Directory</h1>
+            <p class="page-desc">Manage teaching staff, department assignments, and course leads.</p>
+          </div>
+          <div class="page-actions">
+            <a href="teacherform.html" class="btn btn-primary">+ Add Faculty</a>
+          </div>
+        </div>
+
+        <section class="stats-grid" id="teacher-stats"></section>
+
+        <section class="card">
+          <div class="toolbar">
+            <div class="toolbar-group" style="flex:1;min-width:240px;">
+              <input type="search" id="tch-search" class="input" style="min-width:240px;flex:1;max-width:340px;" placeholder="Search by name, email or course...">
+              <select id="tch-filter-course" class="select">
+                <option value="">All Courses</option>
+              </select>
+              <select id="tch-filter-gender" class="select">
+                <option value="">All Genders</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+            <div class="toolbar-group">
+              <select id="tch-sort" class="select">
+                <option value="name-asc">Sort: Name (A–Z)</option>
+                <option value="name-desc">Sort: Name (Z–A)</option>
+              </select>
+              <button class="btn btn-ghost btn-sm" id="tch-clear">Clear</button>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Faculty Member</th>
+                  <th>Designation</th>
+                  <th>Assigned Course</th>
+                  <th>Gender</th>
+                  <th>Status</th>
+                  <th style="text-align:right;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="teacher-table-body"></tbody>
+            </table>
+          </div>
+          <div class="pagination-bar" id="teacher-pagination"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/teacher.js"></script>
+</body>
+</html>

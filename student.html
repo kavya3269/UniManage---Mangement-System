@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students — UniManage — Student Management</title>
+  <link rel="stylesheet" href="style/design-system.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Students Directory</h1>
+            <p class="page-desc">Search, filter, and manage student enrollments and profiles.</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn btn-secondary" id="export-students-btn">Export CSV</button>
+            <a href="studentform.html" class="btn btn-primary">+ Add New Student</a>
+          </div>
+        </div>
+
+        <section class="stats-grid" id="student-stats"></section>
+
+        <section class="card">
+          <div class="toolbar">
+            <div class="toolbar-group" style="flex:1;min-width:240px;">
+              <input type="search" id="stu-search" class="input" style="min-width:250px;flex:1;max-width:340px;" placeholder="Search by name, enrollment # or email...">
+              <select id="stu-filter-course" class="select">
+                <option value="">All Courses</option>
+              </select>
+              <select id="stu-filter-status" class="select">
+                <option value="">All Status</option>
+                <option value="Active">Active</option>
+                <option value="Inactive">Inactive</option>
+              </select>
+            </div>
+            <div class="toolbar-group">
+              <select id="stu-sort" class="select">
+                <option value="name-asc">Sort: Name (A–Z)</option>
+                <option value="name-desc">Sort: Name (Z–A)</option>
+                <option value="enroll-asc">Sort: Enrollment (Asc)</option>
+                <option value="enroll-desc">Sort: Enrollment (Desc)</option>
+                <option value="date-desc">Sort: Admission (Newest)</option>
+                <option value="date-asc">Sort: Admission (Oldest)</option>
+              </select>
+              <button class="btn btn-ghost btn-sm" id="stu-clear-filters">Clear Filters</button>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>Enrollment #</th>
+                  <th>Course</th>
+                  <th>Gender</th>
+                  <th>Admission Date</th>
+                  <th>Status</th>
+                  <th style="text-align:right;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="student-table-body"></tbody>
+            </table>
+          </div>
+
+          <div class="pagination-bar" id="student-pagination"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/student.js"></script>
+</body>
+</html>

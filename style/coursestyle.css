@@ -1,0 +1,349 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    width:100%;
+    display: flex;
+      font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    
+
+}
+/* sidebar */
+.sidebar{
+    padding-left: 20px;
+    padding-top:8px;
+    width: 20%;
+    min-width:250px;
+    height: auto;
+    min-height: 100vh;
+    background-color:#657166;
+    border-right: 3px solid #daebe3;
+}
+.img-div{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 30px;
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo{
+    width: 60px;
+}
+.name{
+    font-size: 27px;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.logobox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.dashboard,.teachers,.students ,.courses ,.reports{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+}
+.link{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+     font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.link:hover{
+    transform: scale(1.2);
+}
+
+/* rigth side */
+.right{
+width: 80%;
+background-color: #CFD6C4;
+}
+
+
+/* navbar */
+.navbar{
+    width: 100%;
+    height: 60px;
+    background-color: #657166;
+    display: flex;
+    align-items: center;
+    
+}
+
+.heading{
+    font-size: 25px;
+    color: white;
+    margin-left: 40px;
+     font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.heading-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.addcourse{
+    padding: 10px 30px;
+    margin-right: 40px;
+    background-color: #7d8f7d;
+    color: white;
+    border: 1px solid #657166;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+.pagename{
+   margin-left: 40px;
+   margin-top: 20px;
+   font-size:25px;
+   letter-spacing: 2.5px;
+    color: #2e3b2f;
+   font-weight: 800;
+   text-decoration: underline;
+   margin-bottom: 40px;
+}
+
+.total-course-grid{
+    width: 93%;
+    margin-left: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+.total-course,.total-undergrad,.total-postgrad{
+    height: 200px;
+    border-radius: 20px;
+    border: 2px solid #2e3b2f;
+    background-color: #7d8f7d;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 5px 5px 15px ;
+}
+.grid-box:hover{
+    transform: scale(1.04);
+}
+
+
+.grid-boxes-img{
+      width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#657166;
+}
+.grid-boxes-img img{
+    width: 50px;
+}
+
+.grid-boxes-text{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size: 20px;
+    color: white;
+    align-items: center;
+}
+.total-course-num,.total-under-num,.total-post-num{
+    font-size: 25px;
+}
+
+/* table */
+
+.info-box{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+    margin-top: 70px;
+    border: 3px solid #2e3b2f;
+    background-color: #657166;
+    padding: 15px;
+    border-radius: 10px;
+}
+.filteration{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-bar-course{
+    width: 250px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 3px;
+    background-color: rgba(255, 255, 255, 0.539);
+    background-color: #F5F7F5;
+    border: 2px solid #2e3b2f;
+    
+}
+
+::placeholder{
+    color: gray;
+}
+
+.right-sort{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+.drop-select{
+    width: 200px;
+    height: 30px;
+    text-align: center;
+    font-size: 16px;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.539);
+    border: 2px solid #2e3b2f;
+    border-radius: 5px;
+     background-color: #F5F7F5;
+}
+
+.sorting{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px ;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.491);
+    border: 2px solid #2e3b2f;
+    border-radius: 5px;
+     background-color: #F5F7F5;
+}
+
+option{
+    background-color: rgba(255, 255, 255, 0.539);
+    color: black;
+}
+
+.filter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px ;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.539);
+    border-radius: 5px;
+     background-color: #F5F7F5;
+}
+
+.info-table{
+    width: 100%;
+    text-align: center;
+    border: 2px solid #2e3b2f;
+    margin-top: 40px;
+    border-radius: 10px;
+    
+}
+table{
+    border-collapse: collapse;
+}
+
+table th{
+padding: 20px 10px ;
+background-color: #7d8f7d;
+border: 2px solid #2e3b2f;
+color: white;
+}
+
+table td{
+    background-color: #657166;
+    padding: 15px;
+    border: 2px solid #2e3b2f;
+    color: white;
+}
+
+.hamburger{
+    padding: 10px 20px;
+    font-size: 30px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    display: none;
+}
+
+@media(max-width:600px){
+    .hamburger{
+        display: block;
+    }
+    .sidebar{
+        display: none;
+    }
+
+    .total-course-grid{
+        grid-template-columns: 1fr ;
+    }
+
+    .right{
+        width: 100%;
+        overflow: hidden;
+    }
+    .total-course-grid{
+        margin-left:20px ;
+    }
+    .info-box{
+        margin-left:10px;
+    }
+
+    .filteration{
+        display: flex;
+        gap: 10px;
+    }
+}
+
+.sidebar.small{
+    display: block;
+    position: fixed;
+    top:60px;
+    left: 0px;
+}
+
+@media screen and (min-width: 605px) and (max-width: 1100px){
+    .total-course-grid{
+        grid-template-columns: 1fr 1fr ;
+    }
+}
+
+
+

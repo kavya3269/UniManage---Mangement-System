@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Form — UniManage</title>
+  <link rel="stylesheet" href="style/design-system.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title" id="tch-form-title">Add Faculty Member</h1>
+            <p class="page-desc">Assign a teacher to a department and primary course.</p>
+          </div>
+          <div class="page-actions">
+            <a href="teacher.html" class="btn btn-secondary">Back to Faculty</a>
+          </div>
+        </div>
+
+        <form id="teacher-form" class="card" novalidate>
+          <div class="card-header">
+            <h2 class="card-title">Faculty Details</h2>
+          </div>
+          <div class="card-body">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="tch-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="tch-name" class="input" placeholder="e.g., Dr. Elena Rostova" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="tch-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="tch-email" class="input" placeholder="faculty@university.edu" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="tch-phone">Phone Number</label>
+                <input type="tel" id="tch-phone" class="input" placeholder="+91 9900112201">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="tch-designation">Designation</label>
+                <input type="text" id="tch-designation" class="input" placeholder="Professor / Lecturer" value="Lecturer">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="tch-course">Assigned Course <span class="req">*</span></label>
+                <select id="tch-course" class="select" required>
+                  <option value="">-- Select Course --</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="tch-gender">Gender <span class="req">*</span></label>
+                <select id="tch-gender" class="select" required>
+                  <option value="">-- Select Gender --</option>
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="tch-status">Status</label>
+                <select id="tch-status" class="select">
+                  <option value="Active">Active</option>
+                  <option value="Inactive">Inactive</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <a href="teacher.html" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary" id="tch-save-btn">Save Faculty</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/teacher.js"></script>
+</body>
+</html>

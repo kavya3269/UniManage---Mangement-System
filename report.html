@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports &amp; Export — UniManage</title>
+  <link rel="stylesheet" href="style/design-system.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Reports &amp; Data Export</h1>
+            <p class="page-desc">Generate filtered institutional reports and export matching records to CSV.</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn btn-secondary" onclick="window.print()">Print Report</button>
+            <button class="btn btn-primary" id="rep-export-btn">Export Current CSV</button>
+          </div>
+        </div>
+
+        <section class="stats-grid" id="report-stats"></section>
+
+        <div class="tabs">
+          <button class="tab-btn active" data-rep="students">Student Reports</button>
+          <button class="tab-btn" data-rep="courses">Course-wise</button>
+        </div>
+
+        <section class="card">
+          <div class="toolbar" id="rep-toolbar">
+            <div class="toolbar-group" id="rep-filters"></div>
+            <div class="toolbar-group">
+              <button class="btn btn-ghost btn-sm" id="rep-clear">Reset Filters</button>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead id="rep-thead"></thead>
+              <tbody id="rep-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/report.js"></script>
+</body>
+</html>

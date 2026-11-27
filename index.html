@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — UniManage — Student Management</title>
+  <link rel="stylesheet" href="style/design-system.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="app-main">
+      <main class="app-content">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Academic Overview</h1>
+            <p class="page-desc">Real-time summary of students, faculty, and courses.</p>
+          </div>
+          <div class="page-actions">
+            <a href="courseform.html" class="btn btn-secondary">+ Add Course</a>
+            <a href="studentform.html" class="btn btn-primary">+ Add Student</a>
+          </div>
+        </div>
+
+        <!-- Core Statistics Cards -->
+        <section class="stats-grid" id="dashboard-stats"></section>
+
+        <!-- Quick Actions -->
+        <section class="card" style="margin-bottom:24px;">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Quick Actions</h2>
+              <p class="card-subtitle">Common workflows across the portal</p>
+            </div>
+          </div>
+          <div class="card-body" style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="studentform.html" class="btn btn-primary">Add New Student</a>
+            <a href="teacherform.html" class="btn btn-secondary">Add Faculty</a>
+            <a href="courseform.html" class="btn btn-secondary">Add New Course</a>
+            <a href="report.html" class="btn btn-secondary">Export CSV Reports</a>
+          </div>
+        </section>
+
+        <!-- Clean 2-Chart Row -->
+        <section class="grid-2" style="margin-bottom:24px;">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Student Enrollment Overview</h2>
+                <p class="card-subtitle">Admissions trend by month</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="chart-box"><canvas id="chart-enrollment"></canvas></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Course-wise Enrollment</h2>
+                <p class="card-subtitle">Students across active programs</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="chart-box"><canvas id="chart-courses"></canvas></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Row: Recent Students & Recent Activities -->
+        <section class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Recently Added Students</h2>
+                <p class="card-subtitle">Latest enrollments</p>
+              </div>
+              <a href="student.html" class="btn btn-ghost btn-sm">View all</a>
+            </div>
+            <div class="card-body" id="recent-students-list" style="padding:12px 20px;"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Recent Activities</h2>
+                <p class="card-subtitle">System audit trail</p>
+              </div>
+            </div>
+            <div class="card-body" id="recent-activities-list" style="padding:12px 20px;"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script/store.js"></script>
+  <script src="script/ui.js"></script>
+  <script src="script/dashboard.js"></script>
+</body>
+</html>
